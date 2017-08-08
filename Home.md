@@ -2,10 +2,10 @@ Bem-vindo a Wiki do Zabbix IT Services
 
 Você tem 8 opções para utilizar nesse aplicativo:
 
-**1.  Listar grupos de hosts**
-- Lista todos os grupos de hosts de um host
-**2.  Listar hosts de um grupo**
-- Lista todos os hosts de um determinado grupo
+**1.  Listar grupos de hosts**<br>
+    - Lista todos os grupos de hosts de um host<br>
+**2.  Listar hosts de um grupo**<br>
+    - Lista todos os hosts de um determinado grupo<br>
 **3.  Listar itens com triggers de um host**
 - Lista apenas itens com triggers cadastradas
 **4.  Listar triggers de um host**
